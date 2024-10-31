@@ -4,6 +4,19 @@ This toolbox is generally a Linux based project.  It's designed to be separable 
 
 GIT is your friend here, use `git clone`.  
 
+## Directory Layout
+
+Suggested, though not required, is a common directory with separate sub-folders for source, debug, & release builds.
+
+```
+me@machine ~/code/toolbox/master % ls -l
+total 12
+drwxr-xr-x 12 me me 4096 Oct 30 08:39 Debug
+drwxr-xr-x 12 me me 4096 Oct 30 08:44 Release
+drwxr-xr-x 13 me me 4096 Oct 28 06:54 src
+```
+The cmake, as provided, will deduce the build type from the directory name.
+
 ## External Dependencies
 
 (more todo here)
